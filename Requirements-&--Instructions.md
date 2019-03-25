@@ -38,7 +38,7 @@ HTTPS_CERT_PATH - Https certificate path
 
 run using:
 ```
-node start app.js
+node app.js
 ```
 or
 ```
