@@ -44,3 +44,13 @@ or
 ```
 npm start
 ```
+
+## Important info
+
+When attempting to register a connecting client, the API will try to look for a collection named 'keyset' by default. Please fill the database with objects that are structured like this:
+
+```
+{ KEY: 'your key goes here' }
+```
+
+There are no strict limitations on what the key can be, but it is recommended at least 128 chars long with a mix of letters/numbers to ensure security.
