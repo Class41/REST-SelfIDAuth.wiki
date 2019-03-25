@@ -8,7 +8,7 @@
 
 To run, download the repository, then in the same directory as package.json, run the following:
 
-```
+```java
 npm install
 ```
 
@@ -16,22 +16,22 @@ modify the configuration file named under "/cfg/configure.js" with the desired v
 
 ```java
 /* Network */
-PORT_NUM 
-BIND_IP              
+PORT_NUM - Port # to bind the API to
+BIND_IP - IP to bind the API to           
 
 /* Threading */
-INSTANCE_COUNT                    
+INSTANCE_COUNT - Number of helper threads possible. Set to -1 for all cores                    
 
 /* Database */
-DB_MODE
-DB_CONN_STRING 
-DB_NAME
+DB_MODE - Mongo or Mock modes are available. Mock is very restricted. Use the legacy mock branch for more support
+DB_CONN_STRING - Mongo connection string in mongodb://[username:password@]host1:port1/ format
+DB_NAME - Name of the database that MongoDb should use for the API
 
 /* EndUser Firmware */
-FIRM_VER
+FIRM_VER - Javascript object, format: { currentVersion: '', url: '', launchop: '' }
 
 /* HTTPS */
-HTTPS_MODE
-HTTPS_KEY_PATH
-HTTPS_CERT_PATH
+HTTPS_MODE - Set to true to enable https
+HTTPS_KEY_PATH - Https key path
+HTTPS_CERT_PATH - Https certificate path
 ```
