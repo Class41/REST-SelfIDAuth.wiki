@@ -35,3 +35,12 @@ HTTPS_MODE - Set to true to enable https
 HTTPS_KEY_PATH - Https key path
 HTTPS_CERT_PATH - Https certificate path
 ```
+
+run using:
+```
+node start app.js
+```
+or
+```
+npm start
+```
