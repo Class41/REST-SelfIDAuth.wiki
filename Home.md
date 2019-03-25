@@ -7,6 +7,6 @@ SelfIDAuth is designed for physically deployed hardware to callback to a server 
 ## Table of Contents
 
 * Introduction
-* Instructions
+* Instructions / Requirements
 * Interfaces
 * License
