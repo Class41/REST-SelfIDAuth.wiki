@@ -6,7 +6,7 @@ SelfIDAuth is designed for physically deployed hardware to callback to a server 
 
 ## Table of Contents
 
-* Introduction
-* Instructions / Requirements
-* Interfaces
-* License
+* [Introduction](https://github.com/Class41/REST-SelfIDAuth/wiki)
+* [Instructions & Requirements](https://github.com/Class41/REST-SelfIDAuth/wiki/Requirements-&--Instructions)
+* [Interfaces](https://github.com/Class41/REST-SelfIDAuth/wiki/Interfaces)
+* [License](https://github.com/Class41/REST-SelfIDAuth/wiki/License)
